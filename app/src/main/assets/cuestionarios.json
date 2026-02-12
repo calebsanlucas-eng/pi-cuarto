@@ -1,0 +1,40 @@
+[
+  {
+    "id": 1,
+    "title": "Cuestionario de Temperamento",
+    "description": "Descubre si eres Sanguíneo, Colérico, Melancólico o Flemático.",
+    "questions": [
+      { "id": 101, "text": "¿Te consideras una persona entusiasta y sociable?", "type": "Sanguíneo" },
+      { "id": 102, "text": "¿Te enojas con facilidad cuando algo no sale como esperas?", "type": "Colérico" },
+      { "id": 103, "text": "¿Analizas mucho antes de tomar una decisión importante?", "type": "Melancólico" },
+      { "id": 104, "text": "¿Prefieres mantener la calma y evitar conflictos?", "type": "Flemático" },
+      { "id": 105, "text": "¿Te gusta ser el centro de atención en reuniones?", "type": "Sanguíneo" },
+      { "id": 106, "text": "¿Te gusta liderar y tomar decisiones rápidamente?", "type": "Colérico" },
+      { "id": 107, "text": "¿Te preocupas por los detalles y la perfección?", "type": "Melancólico" },
+      { "id": 108, "text": "¿Te adaptas fácilmente a diferentes situaciones?", "type": "Flemático" },
+      { "id": 109, "text": "¿Expresas tus emociones con facilidad?", "type": "Sanguíneo" },
+      { "id": 110, "text": "¿Te frustras cuando las personas no siguen tu ritmo?", "type": "Colérico" },
+      { "id": 111, "text": "¿Tiendes a reflexionar mucho sobre el pasado?", "type": "Melancólico" },
+      { "id": 112, "text": "¿Prefieres escuchar antes que hablar?", "type": "Flemático" }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Cuestionario de Orientación Vocacional",
+    "description": "Encuentra la carrera profesional que mejor se adapta a tus habilidades e intereses.",
+    "questions": [
+      { "id": 201, "text": "¿Te gusta resolver problemas matemáticos o lógicos?", "type": "Ingeniería" },
+      { "id": 202, "text": "¿Te interesa el bienestar y cuidado de los animales?", "type": "Veterinaria" },
+      { "id": 203, "text": "¿Disfrutas ayudar a otras personas con sus problemas?", "type": "Psicología" },
+      { "id": 204, "text": "¿Te atrae crear contenido visual o artístico?", "type": "Diseño Gráfico" },
+      { "id": 205, "text": "¿Te interesa cómo funcionan los sistemas tecnológicos?", "type": "Tecnologías de la Información" },
+      { "id": 206, "text": "¿Te gustaría trabajar en el área de la salud?", "type": "Medicina" },
+      { "id": 207, "text": "¿Te gusta organizar, planificar y administrar recursos?", "type": "Administración de Empresas" },
+      { "id": 208, "text": "¿Te interesa enseñar o explicar temas a otras personas?", "type": "Educación" },
+      { "id": 209, "text": "¿Te gustaría emprender tu propio negocio?", "type": "Emprendimiento" },
+      { "id": 210, "text": "¿Te gusta investigar y analizar información?", "type": "Investigación Científica" },
+      { "id": 211, "text": "¿Te interesa la comunicación, medios o redes sociales?", "type": "Comunicación Social" },
+      { "id": 212, "text": "¿Te atrae el trabajo relacionado con leyes y justicia?", "type": "Derecho" }
+    ]
+  }
+]

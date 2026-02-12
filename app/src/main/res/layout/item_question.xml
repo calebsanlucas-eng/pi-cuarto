@@ -1,0 +1,27 @@
+<LinearLayout android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <TextView
+        android:id="@+id/txtQuestion"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+
+        <Button
+            android:id="@+id/btnYes"
+            android:text="Sí" android:layout_height="wrap_content" android:layout_width="100dp"/>
+
+        <Button
+            android:id="@+id/btnNo"
+            android:text="No" android:layout_height="wrap_content" android:layout_width="100dp"/>
+    </LinearLayout>
+</LinearLayout>
